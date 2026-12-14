@@ -30,11 +30,12 @@ Ocean is a real-time 3D live wallpaper, not a looping video.
 
 > [!NOTE]
 > **Latest installation result:** On December 14, 2026, an API-36 Android
-> emulator successfully updated from **1.26.0 (Beta) to 1.30.0** through Ocean's public
+> emulator successfully updated from **1.30.0 to 1.31.0** through Ocean's public
 > updater and Android's system installer, with Ocean set as the live wallpaper. The app
 > data and the wallpaper were kept. Download and integrity checks passed; no scan or block
 > dialog appeared, and no Play Protect override or global protection change was used.
-> On November 26, 2026 the update from **1.25.0 to 1.26.0 (Beta)**,
+> Earlier on December 14, 2026 the update from **1.26.0 (Beta) to 1.30.0**,
+> on November 26, 2026 the update from **1.25.0 to 1.26.0 (Beta)**,
 > on November 15, 2026 the update from **1.24.1 to 1.25.0**, in which the updater of 1.24.1
 > accepted the handover to Ocean's own key, on November 14, 2026
 > the updates from **1.24.0 to 1.24.1** and from **1.24.1 to 1.24.2**, the first version
