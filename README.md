@@ -30,11 +30,12 @@ Ocean is a real-time 3D live wallpaper, not a looping video.
 
 > [!NOTE]
 > **Latest installation result:** On December 15, 2026, an API-36 Android
-> emulator successfully updated from **1.31.0 to 1.31.1** through Ocean's public
+> emulator successfully updated from **1.31.1 to 1.31.2** through Ocean's public
 > updater and Android's system installer, with Ocean set as the live wallpaper. The app
 > data and the wallpaper were kept. Download and integrity checks passed; no scan or block
 > dialog appeared, and no Play Protect override or global protection change was used.
-> On December 14, 2026 the updates from **1.30.0 to 1.31.0** and from **1.26.0 (Beta) to 1.30.0**,
+> Earlier on December 15, 2026 the update from **1.31.0 to 1.31.1**,
+> on December 14, 2026 the updates from **1.30.0 to 1.31.0** and from **1.26.0 (Beta) to 1.30.0**,
 > on November 26, 2026 the update from **1.25.0 to 1.26.0 (Beta)**,
 > on November 15, 2026 the update from **1.24.1 to 1.25.0**, in which the updater of 1.24.1
 > accepted the handover to Ocean's own key, on November 14, 2026
@@ -136,10 +137,11 @@ Please include your phone model, Android version and Ocean version, but no priva
 
 Newest first. Each entry links to its release notes.
 
-APK downloads are offered for the newest versions (currently 1.31.1, 1.31.0, 1.30.0, 1.26.0 and 1.25.0), for 1.24.2 and
-1.24.1 (the switch to Ocean's own signing key), for 1.0.3 and for 0.9.0, the first release. The
-release pages of all other versions were removed on November 15, 2026. Their notes remain here; a
-download link in them now leads to that version's tag page, which has no APK.
+APK downloads are offered for the five newest versions (currently 1.31.2, 1.31.1, 1.31.0, 1.30.0 and 1.26.0), for 1.24.2 and
+1.24.1 (the switch to Ocean's own signing key), for 1.0.3 and for 0.9.0, the first release. Older
+release pages have been removed (1.25.0 on December 15, 2026; earlier versions on November 15,
+2026). Their notes remain here; a download link in them now leads to that version's tag page, which
+has no APK.
 
 **1.31.2:** natural outer-pectoral rowing and inner-pectoral pivot flaring in slow turns, with
 relaxed body curvature for deep disc-shaped reef fish instead of curling near their spine limit.
