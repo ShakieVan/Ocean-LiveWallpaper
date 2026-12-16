@@ -58,15 +58,15 @@ Ocean is a real-time 3D live wallpaper, not a looping video.
 > general Play Protect clearance for these versions.
 > [See the screenshots and installation notes](INSTALLATION.md#google-play-protect).
 
-**[Download Ocean for Android](https://github.com/ShakieVan/Ocean-LiveWallpaper/releases/tag/v1.31.2)**
+**[Download Ocean for Android](https://github.com/ShakieVan/Ocean-LiveWallpaper/releases/tag/v1.31.3)**
 | [Installation & updates](INSTALLATION.md) | [Privacy](PRIVACY.md)
 
-**Latest: 1.31.2** — adds natural, clearly visible outer-pectoral rowing and inner-pectoral pivot
-flaring during slow turns while keeping deep disc-shaped reef fish (Butterflyfish, Bannerfish)
-relaxed and uncramped instead of curling near their spine limit.
+**Latest: 1.31.3** — fixes hooked upper pectoral tips on the Butterflyfish, adds species-calibrated
+multi-ray pectoral waves with biological ray fanning/furling and gentle back-paddling, and makes
+the middle of pectoral, caudal, and median fins visibly more supple.
 Coming from 1.24.0 or older, update to 1.24.1 first (it stays marked "Latest" on GitHub so that
 older versions reach Ocean's own signing key).
-[Release notes](releases/v1.31.2.md) · [All versions](#version-history)
+[Release notes](releases/v1.31.3.md) · [All versions](#version-history)
 
 ## Your Own Corner of the Reef
 
@@ -142,6 +142,11 @@ APK downloads are offered for the five newest versions (currently 1.31.2, 1.31.1
 release pages have been removed (1.25.0 on December 15, 2026; earlier versions on November 15,
 2026). Their notes remain here; a download link in them now leads to that version's tag page, which
 has no APK.
+
+**1.31.3:** fixes hooked upper pectoral tips on the Butterflyfish, adds species-calibrated
+multi-ray pectoral waves with biological ray fanning/furling and gentle back-paddling, and softens
+the middle of pectoral, caudal, and median fins while keeping outer rays and bodies firm.
+[Release notes](releases/v1.31.3.md).
 
 **1.31.2:** natural outer-pectoral rowing and inner-pectoral pivot flaring in slow turns, with
 relaxed body curvature for deep disc-shaped reef fish instead of curling near their spine limit.
