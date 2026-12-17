@@ -58,15 +58,13 @@ Ocean is a real-time 3D live wallpaper, not a looping video.
 > general Play Protect clearance for these versions.
 > [See the screenshots and installation notes](INSTALLATION.md#google-play-protect).
 
-**[Download Ocean for Android](https://github.com/ShakieVan/Ocean-LiveWallpaper/releases/tag/v1.31.3)**
+**[Download Ocean for Android](https://github.com/ShakieVan/Ocean-LiveWallpaper/releases/tag/v1.31.4)**
 | [Installation & updates](INSTALLATION.md) | [Privacy](PRIVACY.md)
 
-**Latest: 1.31.3** — fixes hooked upper pectoral tips on the Butterflyfish, adds species-calibrated
-multi-ray pectoral waves with biological ray fanning/furling and gentle back-paddling, and makes
-the middle of pectoral, caudal, and median fins visibly more supple.
+**Latest: 1.31.4** — Blue tangs and butterflyfish gain thrust from their tail strokes. Large reef fish make fewer quick counterturns. The new 100% speed matches the previous 150%.
 Coming from 1.24.0 or older, update to 1.24.1 first (it stays marked "Latest" on GitHub so that
 older versions reach Ocean's own signing key).
-[Release notes](releases/v1.31.3.md) · [All versions](#version-history)
+[Release notes](releases/v1.31.4.md) · [All versions](#version-history)
 
 ## Your Own Corner of the Reef
 
@@ -137,11 +135,11 @@ Please include your phone model, Android version and Ocean version, but no priva
 
 Newest first. Each entry links to its release notes.
 
-APK downloads are offered for the five newest versions (currently 1.31.2, 1.31.1, 1.31.0, 1.30.0 and 1.26.0), for 1.24.2 and
-1.24.1 (the switch to Ocean's own signing key), for 1.0.3 and for 0.9.0, the first release. Older
-release pages have been removed (1.25.0 on December 15, 2026; earlier versions on November 15,
-2026). Their notes remain here; a download link in them now leads to that version's tag page, which
-has no APK.
+APK downloads are available for the five newest versions and for 1.24.2, 1.24.1, 1.0.3 and 0.9.0.
+Older release notes and tags remain available after their APK downloads are retired.
+
+**1.31.4** — Blue tangs and butterflyfish gain thrust from their tail strokes. Large reef fish make fewer quick counterturns. The new 100% speed matches the previous 150%.
+[Release notes](releases/v1.31.4.md).
 
 **1.31.3:** fixes hooked upper pectoral tips on the Butterflyfish, adds species-calibrated
 multi-ray pectoral waves with biological ray fanning/furling and gentle back-paddling, and softens
