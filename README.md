@@ -29,12 +29,12 @@ Ocean is a real-time 3D live wallpaper, not a looping video.
 | [Download the earlier preview MP4](https://github.com/ShakieVan/Ocean-LiveWallpaper/releases/download/v1.0.3/Ocean-preview-en.mp4)
 
 > [!NOTE]
-> **Latest installation result:** On December 16, 2026, an API-36 Android
-> emulator successfully updated from **1.31.2 to 1.31.3** through Ocean's public
-> updater and Android's system installer. The app data were kept; download and
-> integrity checks passed; no scan or block dialog appeared, and no Play Protect
-> override or global protection change was used.
-> Earlier on December 15, 2026 the updates from **1.31.1 to 1.31.2** and **1.31.0 to 1.31.1**,
+> **Latest installation result** — On December 17, 2026, an API-36 Android
+> emulator updated from **1.31.3 to 1.31.4** through Ocean's public updater and
+> Android's system installer. The installed APK matched the published SHA-256 digest.
+> The reef opened after the update. No scan or block dialog appeared.
+> Earlier on December 16, 2026 the update from **1.31.2 to 1.31.3**,
+> on December 15, 2026 the updates from **1.31.1 to 1.31.2** and **1.31.0 to 1.31.1**,
 > on December 14, 2026 the updates from **1.30.0 to 1.31.0** and from **1.26.0 (Beta) to 1.30.0**,
 > on November 26, 2026 the update from **1.25.0 to 1.26.0 (Beta)**,
 > on November 15, 2026 the update from **1.24.1 to 1.25.0**, in which the updater of 1.24.1
